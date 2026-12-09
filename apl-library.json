@@ -1,20 +1,20 @@
 {
-  "name": "textcompat",
-  "package": "textcompat",
-  "version": "1.0.0",
-  "title": "مكتبة textcompat — مكتبة textcompat للغة APL للغة APL",
-  "description": "مكتبة textcompat للغة APL. كلمات عربية للغة APL تلف حزمة textcompat.",
-  "entry": "textcompat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "textcompat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "textcompat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-textcompat"
+ "name": "textcompat",
+ "package": "textcompat",
+ "version": "1.0.0",
+ "title": "مكتبة textcompat للغة APL",
+ "description": "مكتبة textcompat للغة APL. كلمات عربية للغة APL تلف حزمة textcompat.",
+ "entry": "textcompat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "textcompat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "textcompat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-textcompat"
 }
