@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة textcompat للغة APL
 
 مكتبة textcompat للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `textcompat`.
